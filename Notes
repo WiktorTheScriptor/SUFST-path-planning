@@ -13,6 +13,20 @@
 - validate -> reject a path that leaves the track or curves too much
 - output -> waypoints with speeds
 
+Inputs
+Gate cones
+Crop data
+Triangulate
+Find the first crossing
+Walk the triangles
+Take midpoints
+Clean data
+Create starting data
+Fit spline
+Trim and sample
+Speeds
+Validate
+Outputs
 
 waypoints = np.array([
     [0, 0], [10, 0], [20, 0], [30, 2], [38, 6],   # entry and gentle right
